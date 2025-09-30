@@ -173,18 +173,16 @@ exec bash
 RViz shows:
 
 - Robot position
-
 - Local planner trajectory
-
 - Obstacles & sensor data
 
 
-## Future Work
+## Known Issues & Future Work
+
+> ⚠️ Note: The planner is still under development. While it successfully navigates and avoids obstacles, the trajectories are not always smooth and the obstacle avoidance behavior still requires further tuning and optimization.
 
 - Add global planner & SLAM integration.
-
 - Test with multiple goals.
-
 - Extend to TurtleBot3 Waffle.
 
 
